@@ -19,5 +19,5 @@
      ```cs
      def.materialInst.mainTexture = ETGMod.Databases.Items.ProjectileCollection.inst.spriteDefinitions[id].materialInst.mainTexture;
      def.uvs = ETGMod.Databases.Items.ProjectileCollection.inst.spriteDefinitions[id].uvs.ToArray();
-     ```cs
+     ```
 If you face any problems after doing this, you can @ me in the modding general channel of the Mod the Gungeon discord.
