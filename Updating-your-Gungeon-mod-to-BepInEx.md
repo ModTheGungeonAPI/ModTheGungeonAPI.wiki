@@ -1,4 +1,3 @@
-# Updating your mod from Mod the Gungeon to BepInEx.
 1. Remove all of your mod's references in Visual Studio. 
 2. For the new references you will need:
    * `0Harmony.dll`, `BepInEx.dll`, `Mono.Cecil.dll`, `MonoMod.RuntimeDetour.dll` and `MonoMod.Utils.dll` from your BepInEx's core folder
